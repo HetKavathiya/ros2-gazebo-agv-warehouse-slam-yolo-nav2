@@ -1,4 +1,4 @@
-# ROS 2 Humble Warehouse AGV Robot Simulation in Gazebo: SLAM Mapping, YOLO Object Detection and Nav2 Autonomous Navigation
+# ROS 2 Humble Warehouse AMR Robot Simulation in Gazebo: SLAM Mapping, YOLO Object Detection and Nav2 Autonomous Navigation
 
 ![ROS 2 Humble](https://img.shields.io/badge/ROS%202-Humble-22314E) ![Gazebo Harmonic](https://img.shields.io/badge/Gazebo-Harmonic-orange) ![Nav2](https://img.shields.io/badge/Nav2-autonomous%20navigation-blue) ![YOLO](https://img.shields.io/badge/YOLO-object%20detection-red) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
